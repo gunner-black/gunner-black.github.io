@@ -1,0 +1,49 @@
+:root {
+    --color-bg: #f7f7f5;
+    --color-bg-raised: #f1f1ee;
+    --color-text: #15171b;
+    --color-text-muted: #55585f;
+    --color-border: #dcdcd7;
+
+    --color-accent-blue: #2a4b8d;
+    --color-accent-blue-soft: #e7ecf6;
+    --color-accent-green: #21684a;
+    --color-accent-green-soft: #e5f0ea;
+
+    --accent: var(--color-accent-blue);
+    --accent-soft: var(--color-accent-blue-soft);
+
+    --font-display: serif;
+    --font-body: "Inter", -apple-system, "Segoe UI", sans-serif;
+    --font-mono: "Source Serif 4", serif, monospace;
+ 
+    --fs-body: 1.15rem;
+    --lh-body: 1.8;
+ 
+    --fs-h1: clamp(2.4rem, 3.4vw + 1.6rem, 4rem);
+    --fs-h2: clamp(1.7rem, 1.2vw + 1.3rem, 2.3rem);
+    --fs-h3: clamp(1.25rem, 0.6vw + 1.1rem, 1.5rem);
+    --fs-small: 0.9rem;
+ 
+    --fw-heading: 650;
+
+    --content-width: 700px;
+    --content-width-wide: 860px;
+    --gutter: 24px;
+
+    --space-section: 100px;
+    --space-section-sm: 64px;
+
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --duration-base: 700ms;
+}
+
+[data-page="developer"] {
+  --accent: var(--color-accent-green);
+  --accent-soft: var(--color-accent-green-soft);
+}
+
+[data-page="cookies"], [data-page="privacy"], [data-page="terms-of-use"] {
+  --accent: var(--color-accent-green);
+  --accent-soft: var(--color-accent-green-soft);
+}

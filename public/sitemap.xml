@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://(url)</loc>
+    <lastmod>2026.09.03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://(url)/developer</loc>
+    <lastmod>2026.09.03</lastmod>
+    <changefreq>montly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

@@ -1,12 +1,4 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  text-decoration: none;
-  list-style: none;
-}
-
-:root { /*default theme*/
+:root {
     --primary-color: #f0f0f0;
     --secondary-color: #030303;
     --tertiary-color: #E3E3E3;
@@ -19,7 +11,6 @@
     --gradient-end: rgba(0, 190, 86, 0.8);
     --corner-gradient: 47deg;
     
-    /*ex: italic bold 16px Arial, sans-serif;*/
     --title-font: normal 700 2rem "Pathway Extreme", sans-serif;
     --title-2-font: normal 700 1.7rem "Pathway Extreme", sans-serif;
     --title-3-font: normal 700 1.35rem "Pathway Extreme", sans-serif;
@@ -34,7 +25,10 @@
     --standard-spacing: 1.2rem;
 }
 
-::selection {background: var(--quartenary-color); color: var(--secondary-color);}
+::selection {
+  background: var(--quartenary-color);
+  color: var(--secondary-color);
+}
 
 h1{font: var(--title-font);line-height: 1;}
 h2{font: var(--title-2-font); line-height: 1;}
