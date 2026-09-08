@@ -1,0 +1,48 @@
+@import url("variables.css");
+@import url("components.css");
+@import url("utilities.css");
+@import url("txt.css");
+@import url("img.css");
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 2px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: var(--content-width-wide);
+        margin: 0 auto;
+        padding-inline: var(--gutter);
+    }
+
+    .content {
+        max-width: var(--content-width-wide);
+    }
+
+    @media (min-width: 640px) {
+        section {
+            padding-block: var(--space-section);
+        }
+    }
+}
+
+@media (max-width: 640px) {
+    .o-split {
+        grid-template-columns: 1fr;
+    }
+}
