@@ -15,6 +15,8 @@
 .u-gap-1 { gap: var(--space-1); }
 .u-gap-4 { gap: var(--space-4); }   
 
+.u-align-start { align-items: flex-start; }
+
 /* Tipography */
 .u-text-center { text-align: center; }
 .u-text-left { text-align: left; }
@@ -23,6 +25,7 @@
 .u-font-bold { font-weight: var(--font-weight-bold); }
 .u-font-normal { font-weight: var(--font-weight-normal); }
 
+.u-text-xs { font-size: var(--font-size-xs); }
 .u-text-sm { font-size: var(--font-size-sm); }
 .u-text-lg { font-size: var(--font-size-lg); }
 
