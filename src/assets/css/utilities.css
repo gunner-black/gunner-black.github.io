@@ -1,4 +1,4 @@
-@import url("/variables.css");
+@import url("./variables.css");
 
 /* Margin */
 .u-mt-0 { margin-top: var(--space-0); }
