@@ -1,7 +1,4 @@
-import barba from 'https://unpkg.com/@barba/core';
-import barbaCSS from 'https://unpkg.com/@barba/css';   
-
-barba.use(barbaCSS);
+barba.use(barbaCss);
 
 barba.init({
   transitions: [
