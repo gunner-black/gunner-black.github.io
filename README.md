@@ -13,6 +13,7 @@ Site pessoal focado em performance e SEO técnico. Transições de páginas sem 
 - SEO, com Schema.org e llms.txt: Oferecendo visibilidade em busca além dos mecanismo de pesquisa tradicionais, em conformidade com as novas tecnologias de agente de IA.
 
 ## Estrutura
+```markdown
 /
 ├── index.html
 ├── AGENTS.md
@@ -57,6 +58,7 @@ Site pessoal focado em performance e SEO técnico. Transições de páginas sem 
             ├── terms-of-use.html
             ├── privacy.html
             └── cookies.html
+```
 
 ### CSS convensões
 - main.css: centralização de estilização.
@@ -84,8 +86,6 @@ Site pessoal focado em performance e SEO técnico. Transições de páginas sem 
 
 This project is licensed under the [MIT License](LICENSE).
 
----
-```markdown
 #### [Kauã Sales]
 > Materials engineer in training at the Federal University of Cariri (UFCA).
 
@@ -93,5 +93,3 @@ This project is licensed under the [MIT License](LICENSE).
 - [Site](https://github.com/gunner-black/gunner-black.github.io)
 - [GitHub](https://github.com/gunner-black)
 - [Lattes](http://lattes.cnpq.br/9947652074551169)
-
-```
