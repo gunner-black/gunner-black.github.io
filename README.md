@@ -1,67 +1,97 @@
-# 🎯 Kaua Sales Landing Page
+# gunner-black.github.io
+Desenvolvimento de página pessoal, para portfólio, e currículo acadêmico e profissional. Com HTML semântico, CSS vanila com arquitetura de camadas, transições SPA via barba.js. Sem framework, e sem build step.
+
+[![MIT](https://img.shields.io/badge/license-MIT-4ec9b0.svg)](LICENSE)
+[![barba.js](https://img.shields.io/badge/barba.js-2.x-ff6b35.svg)](https://github.com/barbajs/barba.js)
 
 ## Overview
+Site pessoal focado em performance e SEO técnico. Transições de páginas sem recarregar o DOM — por meio da biblioteca de JavaScript "barba.js", que preserva seu estado e animação entre visualizações.
 
-This repository hosts a **High-Conversion Sales Landing Page**, designed to showcase and promote a specific product or service efficiently. The page is built for speed and clarity, following best practices for marketing and user experience (UX).
+- Estrutura em HTML semântico: Dado por acessibilidade e SEO.
+- Estilo em CSS vanila, com multi camadas: Entregando zero dependência externa e controle total de estilização e comportamento.
+- Interação entre JS vanila e a biblioteca "barba.js": Com SPA feel sem bundler.
+- SEO, com Schema.org e llms.txt: Oferecendo visibilidade em busca além dos mecanismo de pesquisa tradicionais, em conformidade com as novas tecnologias de agente de IA.
 
-The project is successfully deployed as a static site using **GitHub Pages**.
+## Estrutura
+/
+├── index.html
+├── AGENTS.md
+├── LICENSE
+├── README.md
+├── .gitignore
+│
+├── docs/
+│   ├── adr/
+│   ├── assets/
+│   ├── idea/
+│   ├── changelog.md
+│   ├── content-guide.md
+│   ├── roadmap.md
+│   └── style.guide.md
+│
+├── public/
+│   ├── images/
+│   ├── llms.txt
+│   ├── robots.txt
+│   └── sitemap.xml
+│
+└── src/
+    ├── assets/
+    |   ├── css/
+    |   |   ├── main.css
+    |   |   ├── variables.css
+    |   |   ├── responsive.css
+    |   |   ├── utilities.css
+    |   |   ├── components.css
+    |   |   ├── img.css
+    |   |   ├── txt.css
+    |   |   └── animation.css
+    |   └── js/
+    |       ├── libs/
+    |       ├── main.js
+    |       ├── barba.js
+    |       └── animation.js
+    ├── components/
+    └── page/
+            ├── unlist/
+            ├── terms-of-use.html
+            ├── privacy.html
+            └── cookies.html
 
-## 🌟 Key Features
+### CSS convensões
+- main.css: centralização de estilização.
+- variables.css: folha de variáveis de estilo.
+- responsive.css: dinamica de comportamente em relação a porta de visualização.
+- utilities.css: classes atômicas de uma propiedade.
+- components.css: estilização de blocos.
+- img.css: comportamendo de arquivos visuais.
+- txt.css: tipografia central.
+- animation.css: desenvolvimento de comportamento dinamico.
 
-* **Conversion-Focused Design:** Clean layout optimized to drive user action (e.g., lead generation, direct sales).
-* **Static Site Performance:** Fast loading times and high availability ensured by hosting on GitHub Pages.
-* **Analytics Integration (GA4):** Full integration with Google Analytics 4 (GA4) to meticulously track:
-    * Traffic sources and user behavior.
-    * Conversion rates and funnel effectiveness.
-* **Responsive Layout:** Fully optimized for desktop, tablet, and mobile devices.
-* **Clean Codebase:** Developed using semantic HTML and maintainable CSS.
+### SEO
+- "HTML" semântico, com uso de tags de estrutura. 
+- "JSON-LD" com base objetivo e formulação da página, usando-se de artefato os tipos "Person" e "Head".
+- Entrega de índice, com "llms.txt", para agentes de IA, com lincamento, tags de importância e blockquote.
+- "Meta description" única por página, e uso de "org:(...)" e "twitter:(...)".
 
-## 🛠️ Technologies Used
+## Documentação
+- "AGENTS.md" emite decisões e contexto para agentes de IA operarem sobre o projeto. 
+- O "adr/" indica decisões de arquitetura.
+- "changelog.md" para histórico de mudanças.
+- Tipo "(name)-guide", abordam tutoriais para criação, e estilização de componentes ou funções.
+- "roadmap.md", define as rotas e decisões tomadas de acordo com etapa do projeto. 
 
-* **HTML5:** For content structure.
-* **CSS3:** For modern, responsive styling.
-* **JavaScript:** For minor UX enhancements (e.g., navigation effects, modals).
-* **Google Analytics 4 (GA4):** For detailed web performance tracking.
-
-## 🔗 Live Deployment
-
-The latest version of the Kaua Sales Landing Page is live and accessible via GitHub Pages.
-
-**Live URL:**
-`https://gunner-black.github.io/kaua-sales/`
-
-## 📈 Analytics Configuration
-
-To monitor the performance of the sales funnel, the Google Analytics 4 tracking code is embedded directly into the `<head>` section of the main `index.html` file.
-
-* **Tracking ID:** `G-XXXXXXXXXX` (Remember to replace this with your actual GA4 Measurement ID)
-
-## 📄 Getting Started (Local Setup)
-
-Follow these steps to clone and run the project locally for development or review:
-
-1.  **Clone the Repository:**
-    ```bash
-    git clone [https://github.com/gunner-black/kaua-sales.git](https://github.com/gunner-black/kaua-sales.git)
-    ```
-2.  **Navigate to the Directory:**
-    ```bash
-    cd kaua-sales
-    ```
-3.  **Open the Page:**
-    Open the `index.html` file in your web browser (e.g., Chrome, Firefox) to view the project.
-
-## 🚀 Future Enhancements
-
-* **A/B Testing Implementation:** Integrate tools for testing different headlines and CTAs to maximize conversion.
-* **Advanced Lead Capture:** Connect the form fields to an external CRM or email service provider via API (e.g., Netlify Forms or a custom backend).
-* **Performance Optimization:** Further minimize CSS and image sizes to achieve a perfect Google PageSpeed score.
-
-## 🧑‍💻 Author
-
-**[Kauã Sales]**
-* GitHub: [@gunner-black](https://github.com/gunner-black)
-
-## ⚖️ License
 
 This project is licensed under the [MIT License](LICENSE).
+
+---
+```markdown
+#### [Kauã Sales]
+> Materials engineer in training at the Federal University of Cariri (UFCA).
+
+- [Presentation](https://github.com/gunner-black/gunner-black)
+- [Site](https://github.com/gunner-black/gunner-black.github.io)
+- [GitHub](https://github.com/gunner-black)
+- [Lattes](http://lattes.cnpq.br/9947652074551169)
+
+```
