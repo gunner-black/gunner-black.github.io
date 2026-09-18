@@ -1,4 +1,7 @@
 /*animation*/
+html {
+  scroll-behavior: smooth;
+}   
 /*rolling*/
 .animate-while-rolling {
     opacity: 0; transform: translateY(20px);
