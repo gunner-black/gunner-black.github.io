@@ -1,3 +1,15 @@
+/* 
+    Escalar esse código para puxar dados dos meus repositórios no github e criar cards. 
+
+    Criar dentro de componente:
+    <div class="name" id="name"></div>
+
+    iniciação na página:
+    import { initGrid } from '/src/assets/js/grid.js';
+    initGrid();
+
+*/
+
 export function initGrid() {
     const grid = document.getElementById('grid');
 

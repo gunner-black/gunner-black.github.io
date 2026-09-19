@@ -3,8 +3,7 @@
 > Resumo em 1-2 linhas do que o site é.
 
 ## Seções
-- [Home](https://) — apresentação e posicionamento
-- [Programação](https://) — serviços e projetos
+- [Home](https://gunner-black.github.io/) — apresentação e posicionamento
 
 ## Contato
 - LinkedIn: linkedin.com/in/
