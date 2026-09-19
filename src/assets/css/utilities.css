@@ -29,7 +29,7 @@
 .u-text-sm { font-size: var(--font-size-sm); }
 .u-text-lg { font-size: var(--font-size-lg); }
 
-.u-line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } 
+.u-line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } 
 
 .u-color-primary { color: var(--color-primary); }
 .u-color-danger { color: var(--color-danger); }
