@@ -3,34 +3,34 @@ export function initGrid() {
 
     if (!grid) return;
 
-    const icons = ['🎓', '🔍', '∑', '📖', '🔄', '🎨', '🗒️', '⏱️', '🧭', '📊', '✉️', '🧩'];
+    const icons = ['<i class="fa-solid fa-book"></i>', '<i class="fa-solid fa-compass-drafting"></i>', '<i class="fa-solid fa-gear"></i>'];
 
     const items = [
-        { title: 'Khan Academy', desc: 'Aprenda conceitos no seu ritmo.' },
-        { title: 'Google Scholar', desc: 'Encontre pesquisas acadêmicas.' },
-        { title: 'Wolfram Alpha', desc: 'Resolva e calcule.' },
-        { title: 'Project Gutenberg', desc: 'Milhares de livros clássicos grátis.' },
-        { title: 'Quizlet', desc: 'Flashcards e revisão.' },
-        { title: 'Canva', desc: 'Crie apresentações.' },
-        { title: 'Google Keep', desc: 'Notas rápidas, sempre à mão.' },
-        { title: 'Pomofocus', desc: 'Sessões simples de foco Pomodoro.' }
+        { title: 'Khan Academy', desc: 'Aprenda conceitos no seu ritmo.', link: 'https://www.google.com/' },
+        { title: 'Google Scholar', desc: 'Encontre pesquisas acadêmicas.', link: '#' },
+        { title: 'Wolfram Alpha', desc: 'Resolva e calcule.', link: '#' },
+        { title: 'Project Gutenberg', desc: 'Milhares de livros clássicos grátis.', link: '#' },
+        { title: 'Quizlet', desc: 'Flashcards e revisão.', link: '#' },
+        { title: 'Canva', desc: 'Crie apresentações.', link: '#' }
     ];
 
-    function makeCard({ title, desc }) {
+    function makeCard({ title, desc, link }) {
         const card = document.createElement('article');
         card.className = 'card';
 
         const icon = icons[Math.floor(Math.random() * icons.length)];
 
         card.innerHTML = `
-            <div class="card-top">
-                <div class="icon">${icon}</div>
-                <div class="dots" aria-hidden="true">•••</div>
-            </div>
-            <div>
-                <div class="card-title">${title}</div>
-                <div class="card-desc">${desc}</div>
-            </div>
+            <a href="${link}">
+                <div class="card-top">
+                    <div class="icon">${icon}</div>
+                    <div class="dots" aria-hidden="true">•••</div>
+                </div>
+                <div>
+                    <div class="card-title">${title}</div>
+                    <div class="card-desc">${desc}</div>
+                </div>
+            </a>
         `;
 
         return card;
