@@ -4,6 +4,7 @@
 @import url("img.css");
 @import url("components.css");
 @import url("utilities.css");
+@import url("animation.css");
 @import url("responsive.css");
 
 *,
@@ -26,12 +27,6 @@ h1::selection {
     color: var(--color-gray-700);
 }
 
-ul {
-    padding: 0;
-    margin: 0;
-    list-style: none;
-}
-
 html {
     -webkit-text-size-adjust: 100%;
     scroll-behavior: smooth;
@@ -46,6 +41,7 @@ body {
     font-size: var(--font-size-body);
     line-height: var(--line-height);
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 header {
@@ -56,6 +52,12 @@ header {
 
 main {
     padding: 0;
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
 }
 
 article {
@@ -78,4 +80,10 @@ footer {
     flex-wrap: wrap;
     gap: var(--space-4);
   }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
