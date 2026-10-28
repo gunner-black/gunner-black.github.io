@@ -7,15 +7,18 @@
   --color-blue-700: #1d4ed8;
   --color-blue-900: #1e3a8a;
 
-  --color-gray-50: #f9fafb;
-  --color-gray-100: #f7f7f7;
-  --color-gray-200: #eae8e8;
-  --color-gray-300: #e8e8e8;
-  --color-gray-400: #9ca3af;
-  --color-gray-700: #374151;
-  --color-gray-900: #111827;
+  --color-white: #ffffff;
+  --color-gray-50: #fafafa;
+  --color-gray-100: #f2f2f2;
+  --color-gray-200: #e5e5e5;
+  --color-gray-300: #d6d6d6;
+  --color-gray-400: #a3a3a3;
+  --color-gray-600: #6b6b6b;
+  --color-gray-800: #2b2b2b;
+  --color-gray-900: #2a2a2a;
+  --color-ink: #141414;
 
-  --color-red-500: #ef4444;
+  --color-red-500: #b3261e;
   --color-green-500: #22c55e;
   --color-amber-500: #f59e0b;
 
@@ -24,10 +27,24 @@
   --space-2: 0.5rem;
   --space-3: 0.75rem;
   --space-4: 1rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-12: 5rem;
+  --space-16: 6rem;
+  --space-20: 8rem;
+
+  --space-section: clamp(3.25rem, 2.6rem + 3vw, 6.5rem);
+  --space-page: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+
+  --container-pad: var(--space-4);
+  --content-width: 42rem;
+  --content-width-lg: 46rem;
+  --container-max: 68rem;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Source Serif 4", serif, monospace;
 
   --font-size-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
   --font-size-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);
@@ -36,6 +53,23 @@
   --font-size-xl: clamp(1.25rem, 1rem + 1.25vw, 2rem);
   --font-size-2xl: clamp(1.5rem, 1rem + 2.5vw, 3rem);
   --font-size-3xl: clamp(2rem, 1rem + 5vw, 5rem);
+  --font-size-hero: clamp(2.25em, 1.5rem + 3.4vw, 4.25rem);
+  
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-black: 800;
+  
+  --leading-tight: 1.25;
+  --leading-snug: 1.35;
+  --leading-normal: 1.6;
+  --leading-loose: 1.8;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.09em;
 
   --font-width-sm: 18ch;
   --font-width-base: 40ch;
@@ -49,23 +83,12 @@
   --letter-spacing-normal: 0;
   --letter-spacing-wide: 0.02em;
 
-  --font-weight-normal: 400;
-  --font-weight-medium: 500;
-  --font-weight-semibold: 600;
-  --font-weight-bold: 700;
-
-  --font-sans: "Inter", -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "Source Serif 4", serif, monospace;
-
-  --leading-tight: 1.25;
-  --leading-normal: 1.5;
-  --leading-loose: 1.75;
-
   --radius-sm: 0.25rem;
   --radius-md: 0.5rem;
   --radius-lg: 0.75rem;
   --radius-full: 9999px;
 
+  --shadow-none: none;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
   --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
@@ -74,30 +97,34 @@
   --duration-normal: 250ms;
   --duration-slow: 400ms;
   --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
-
+  
+  --z-header: 100;
   --z-dropdown: 100;
   --z-sticky: 200;
   --z-modal: 300;
+  --z-banner: 300;
   --z-toast: 400;
 
-  --color-primary: var(--color-blue-500);
+  --color-bg: var(--color-white);
+  --color-bg-subtle: var(--color-gray-50);
+  --color-bg-inverse: var(--color-ink);
+
+  --color-text: var(--color-ink);
+  --color-text-body: var(--color-gray-900);
+  --color-text-muted: var(--color-gray-600);
+  --color-text-faint: var(--color-gray-400);
+  --color-text-inverse: var(--color-white);
+  
+  --color-primary: var(--color-ink);
   --color-primary-hover: var(--color-blue-700);
-  --color-secondary: var(--color-gray-700);
   --color-danger: var(--color-red-500);
   --color-success: var(--color-green-500);
   --color-warning: var(--color-amber-500);
 
-  --color-text: var(--color-gray-900);
-  --color-text-muted: var(--color-gray-400);
-  --color-text-inverse: #ffffff;
-
-  --color-bg: #ffffff;
-  --color-bg-subtle: var(--color-gray-50);
-  --color-bg-muted: var(--color-gray-100);
-
   --color-border: var(--color-gray-100);
   --color-border-strong: var(--color-gray-400);
 
+  /**/
   --space-component: var(--space-2);
   --space-section: var(--space-8);
   --space-page: var(--space-16);
@@ -107,15 +134,10 @@
   --font-size-h1: var(--font-size-3xl);
   --font-size-h2: var(--font-size-2xl);
   --font-size-h3: var(--font-size-xl);
-
-  --container-max: 75rem;
-  --container-pad: var(--space-4);
 }
 
 [data-page="cookies"],
 [data-page="privacy"],
 [data-page="terms-of-use"] {
-  --color-primary: var(--color-gray-900);
-  --color-primary-hover: var(--color-gray-700);
-  --color-secondary: var(--color-gray-400);
+  --content-width-lg: 42rem;
 }

@@ -28,20 +28,22 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!--
   <link
     href="https://fonts.googleapis.com/css2?family=Pathway+Extreme:opsz,wdth,wght@8..144,75..100,700&family=Roboto&display=swap"
     rel="stylesheet">
-
+    
   <link rel="stylesheet" href="./src/assets/css/variables.css" />
-  <link rel="stylesheet" href="./src/assets/css/main.css" />
   <link rel="stylesheet" href="./src/assets/css/utilities.css" />
   <link rel="stylesheet" href="./src/assets/css/responsive.css" />
   <link rel="stylesheet" href="./src/assets/css/txt.css" />
 
+  <script defer src="https://kit.fontawesome.com/c8d5f362a9.js" crossorigin="anonymous"></script>
+  -->
+  <link rel="stylesheet" href="./src/assets/css/main.css" />
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-  <script defer src="https://kit.fontawesome.com/c8d5f362a9.js" crossorigin="anonymous"></script>
 
   <script type="application/ld+json">
   {
@@ -92,226 +94,298 @@
   }
   </script>
 </head>
-
-<body class="l-page" data-barba="wrapper">
-  <header class="o-container o-row o-row-between">
-    <nav aria-label="Navegação principal" class="">
-      <section id="fast-acess" class="u-w-full">
-        <a href="/" aria-current="page" class="u-text-lg">Kauã Sales</a>
-      </section>
-      <section id="fast-acess" class="u-w-full u-gap-4">
-        <a rel="noopener" target="_blank" title="" href="mailto:kauasalesfeitosa@gmail.com">
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-        <a rel="noopener" target="_blank" title="" href="http://">
-          <i class="fa-brands fa-instagram"></i>
-        </a>
-      </section>
-    </nav>
-  </header>
-
-  <main class="l-page" data-barba="container" data-barba-namespace="home">
-    <section id="hero" class="o-container">
-      <div class="o-split">
-        <div class="o-stack">
-          <h1>Kauã Sales</h1>
-          <p>Engenheiro de Materiais | <span lang="en">Programming</span></p>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            Fusce gravida, tortor in venenatis semper,
-            eros magna commodo felis, eu mattis erat diam id dolor.
-          </p>
-          <a href="#contact" class="u-font-normal">Contato</a>
-        </div>
-        <div class="o-stack">
-          <figure>
-            <img src="" alt="">
-            <figcaption>(Detalhes))</figcaption>
-          </figure>
-        </div>
+<body class="l-page" id="page" data-barba="wrapper">
+  <header class="c-masthead">
+    <div class="o-container c-masthead__inner">
+      <div class="c-masthead__main">
+        <a href="/" aria-current="page" class="c-masthead__name">Kauã Sales</a>
+        <p class="c-masthead__role">Estudante de Engenharia de Materiais</p>
+        <nav class="c-links-row" aria-label="Perfis acadêmicos e profissionais">
+          <a rel="noopener" target="_blank" href="https://github.com/gunner-black">GitHub</a>
+          <span class="c-links-row__dot" aria-hidden="true">·</span>
+          <a rel="noopener" target="_blank" href="http://lattes.cnpq.br/9947652074551169">Lattes</a>
+          <span class="c-links-row__dot" aria-hidden="true">·</span>
+          <a rel="noopener" target="_blank" href="https://www.linkedin.com/in/kaua-sales">LinkedIn</a>
+          <span class="c-links-row__dot" aria-hidden="true">·</span>
+          <!--
+          <a rel="noopener" target="_blank" href="#" title="Adicione seu link do ORCID">ORCID</a>
+          -->
+        </nav>
       </div>
-    </section>
-    <section id="conviction" class="o-container">
-      <p class="u-text-lg">
-        Nulla id commodo est, ac interdum erat.
-        <mark>Fusce eget elit in arcu sodales tempor.</mark>
-        Quisque sit amet eros arcu.
-        Mauris vulputate pharetra lacus, vitae volutpat risus vehicula id.
-        Vestibulum ante mauris, dignissim ullamcorper purus ut, tempor mollis eros.
-        Sed quis leo cursus nisl congue eleifend.
+      <a class="c-lang-switch" href="./en/" hreflang="en" lang="en" title="Read this page in English">EN</a>
+    </div>
+  </header>
+</body>
+
+<main class="l-page" data-barba="wrapper">
+  <div class="o-container c-article" data-reading-time-source>
+    <section class="c-hero">
+      <h1>Entre a bancada e o algoritmo: matéria como dado, dado como método.</h1>
+      <!-- time estimation tool -->
+      <p class="c-hero__meta">
+        <span id="reading-time" data-template="~{n} min de leitura">calculando tempo de leitura…</span>
       </p>
     </section>
-    <section id="activities" class="o-container">
-      <!-- Seção com atividades realizdadas -->
-      <h2>Atividades</h2>
-      <ul class="o-snippet c-list">
-        <li class="o-snippet u-p-4 u-mt-2">
-          <h3>Bolsista de iniciação científica</h3>
+
+    <nav class="c-toc" aria-label="Sumário">
+        <p class="c-eyebrow c-toc__title">Sumário</p>
+        <ol class="c-toc__list">
+          <li>
+            <a class="c-toc__link" href="#carta-de-apresentacao">
+              <span class="c-toc__index">01</span>
+              <span class="c-toc__label">Carta de Apresentação</span>
+            </a>
+          </li>
+          <li>
+            <a class="c-toc__link" href="#trajetoria">
+              <span class="c-toc__index">02</span>
+              <span class="c-toc__label">Trajetória &amp; Fundação Científica</span>
+            </a>
+          </li>
+          <li>
+            <a class="c-toc__link" href="#materiais-computacionais">
+              <span class="c-toc__index">03</span>
+              <span class="c-toc__label">Materiais Computacionais &amp; Tecnologia</span>
+            </a>
+          </li>
+          <li>
+            <a class="c-toc__link" href="#projetos">
+              <span class="c-toc__index">04</span>
+              <span class="c-toc__label">Projetos &amp; Plataformas</span>
+            </a>
+          </li>
+          <li>
+            <a class="c-toc__link" href="#contato">
+              <span class="c-toc__index">05</span>
+              <span class="c-toc__label">Contato &amp; Colaboração Científica</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
+
+      <section id="presentation" class="c-section c-section--first">
+        <h2>Carta de Apresentação</h2>
+        <p>
+          Estudo engenharia de materiais partindo de uma premissa simples: a próxima geração de descobertas em
+          ciência de materiais não sairá apenas do laboratório, mas da capacidade de tratar dados experimentais como
+          infraestrutura de pesquisa. Minha formação começou na bancada — síntese, caracterização, química de
+          coordenação — e hoje se estende ao código, onde tento responder às mesmas perguntas com outras
+          ferramentas: modelagem computacional, mineração de dados e aprendizado de máquina.
+        </p>
+        <p>
+          Não vejo essas duas frentes como complementares por conveniência, mas como uma única disciplina. Um
+          material sintetizado sem estrutura de dados que o acompanhe perde reprodutibilidade. Um modelo preditivo
+          sem entendimento físico do sistema perde significado. Trabalho na interseção onde nenhuma das duas coisas
+          pode faltar.
+        </p>
+        <p>
+          Esta página existe para tornar essa trajetória verificável — não para descrevê-la em adjetivos.
+        </p>
+      </section>
+
+      <section id="trajectory" class="c-section">
+        <h2>Trajetória &amp; Fundação Científica</h2>
+
+        <div class="c-subsection">
+          <h3>Iniciação Científica Júnior — CNPq/MCTI</h3>
           <p>
-            Maecenas eget luctus purus.
-            Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae;
-            Nullam rutrum porttitor felis, a ultricies magna euismod molestie
+            Fui bolsista de Iniciação Científica Júnior (CNPq/MCTI), com atuação em química de coordenação,
+            nanocatálise e síntese de materiais. Esse período estabeleceu a base experimental que hoje orienta como
+            leio — e questiono — resultados gerados por modelos computacionais: sei o que um dado representa
+            fisicamente antes de tratá-lo estatisticamente.
           </p>
-        </li>
-        <li class="o-snippet u-p-4">
-          <h3>Agente socioambiental</h3>
-          <p>
-            Proin consequat fringilla nibh sit amet elementum.
-            Curabitur vitae pretium purus, eu vestibulum turpis.
-            Nullam porta, eros semper condimentum consequat,
-            enim turpis consectetur lectus, eu semper leo augue vitae purus.
-          </p>
-        </li>
-        <li class="o-snippet u-p-4">
-          <h3>Student representative</h3>
-          <p>
-            Proin consequat fringilla nibh sit amet elementum.
-            Curabitur vitae pretium purus, eu vestibulum turpis.
-            Nullam porta, eros semper condimentum consequat,
-            enim turpis consectetur lectus, eu semper leo augue vitae purus.
-          </p>
-        </li>
-      </ul>
-    </section>
-    <section id="training" class="o-container">
-      <!-- Seção com atividades realizdadas -->
-      <h2>Formação acadêmica</h2>
-      <ul class="o-snippet c-list">
-        <li class="o-snippet u-p-4 u-mt-2">
-          <h3>Engenharia de Materiais</h3>
-          <p>
-            In quam nibh, vulputate nec volutpat bibendum,
-            porttitor sed leo. Etiam faucibus diam id venenatis sodales.
-            Pellentesque tortor turpis, rutrum quis malesuada ac,
-            mattis varius dolor. Morbi euismod tempus turpis eget ornare.
-            Mauris tincidunt aliquam lectus sit amet tempus.
-          </p>
-        </li>
-      </ul>
-    </section>
-    <section id="languages" class="o-container">
-      <h2>Idiomas</h2>
-      <ul class="o-row u-gap-4 c-list-row">
-        <li class="o-row c-list-item">
-          <div class="icon"><i class="fa-solid fa-language"></i></div>
-          <p>Português</p>
-        </li>
-        <li class="o-row c-list-item">
-          <div class="icon"><i class="fa-solid fa-language"></i></div>
-          <p>Inglês</p>
-        </li>
-        <li class="o-row c-list-item">
-          <div class="icon"><i class="fa-solid fa-language"></i></div>
-          <p>Espanhol</p>
-        </li>
-        <li class="o-row c-list-item">
-          <div class="icon"><i class="fa-solid fa-language"></i></div>
-          <p>Alemão</p>
-        </li>
-      </ul>
-    </section>
-    <section id="tools" class="o-container">
-      <h2>Linguagens e ferramentas</h2>
-      <ul class="o-row u-gap-4 c-list-row">
-        <li class="o-row c-list-item">
-          <i class="fa-solid fa-book"></i>
-          <p>Python</p>
-        </li>
-        <li class="o-row c-list-item">
-          <i class="fa-solid fa-book"></i>
-          <p>Front-end</p>
-        </li>
-        <li class="o-row c-list-item">
-          <i class="fa-solid fa-book"></i>
-          <p>Tailwind CSS</p>
-        </li>
-        <li class="o-row c-list-item">
-          <i class="fa-solid fa-book"></i>
-          <p>Next.js</p>
-        </li>
-        <li class="o-row c-list-item">
-          <i class="fa-solid fa-book"></i>
-          <p>VS Code</p>
-        </li>
-        <li class="o-row c-list-item">
-          <i class="fa-solid fa-book"></i>
-          <p>Claude</p>
-        </li>
-      </ul>
-    </section>
-    <section id="honors" class="o-container">
-      <div>
-        <h2>Medalhas e menções</h2>
-        <div>
-          <h3>Pesquisa e desenvolvimento</h3>
-          <ul class="o-row u-gap-4 c-list-row">
-            <li class="o-row c-list-item">
-              <p>
-                Fusce ut mauris ut quam maximus varius.
-                Phasellus a porta turpis.
-                Aenean ut massa ac metus luctus maximus a vitae mi.
-                Vivamus et auctor lectus, eu ornare lacus.
-              </p>
-            </li>
-          </ul>
         </div>
-        <div>
-          <h3>Olimpiadas</h3>
-          <ul class="o-row u-gap-4 c-list-row">
-            <li class="o-row c-list-item">
-              <p>
-                Donec ac sem quis massa porta mattis.
-                Integer sollicitudin pulvinar egestas.
-                Praesent sed dolor in lectus mattis suscipit.
-                Pellentesque eleifend lacinia metus a vestibulum.
-              </p>
-            </li>
-          </ul>
+
+        <div class="c-subsection">
+          <h3>Química de Coordenação, Nanocatálise e Síntese de Materiais</h3>
+          <p>
+            O trabalho de bancada nesse período envolveu compreensão de mecanismos de coordenação e comportamento
+            catalítico em escala nanométrica — o tipo de problema onde pequenas variações estruturais produzem
+            grandes variações de propriedade, e onde dados de qualidade são tão determinantes quanto o desenho
+            experimental.
+          </p>
         </div>
+      </section>
+
+      <section id="computational-materials" class="c-section">
+        <h2>Materiais Computacionais &amp; Tecnologia</h2>
+
+        <div class="c-subsection">
+          <h3>Ciência de Dados em Python</h3>
+          <p>
+            Uso Python como ferramenta primária de análise de dados científicos — da limpeza e estruturação de
+            conjuntos experimentais à extração de padrões em repositórios de materiais.
+          </p>
+        </div>
+
+        <div class="c-subsection">
+          <h3>Machine Learning aplicado a propriedades de materiais</h3>
+          <p>
+            Aplico aprendizado de máquina e modelagem computacional à previsão de propriedades físicas de materiais,
+            com foco em automatizar etapas de processos físicos e químicos tradicionalmente manuais — reduzindo o
+            ciclo entre hipótese e validação.
+          </p>
+        </div>
+
+        <div class="c-subsection">
+          <h3>Bibliotecas &amp; Ferramentas</h3>
+
+          <div class="c-tool-group">
+            <p class="c-eyebrow c-tool-group__label">Dados &amp; Machine Learning</p>
+            <ul class="c-tool-grid">
+              <li class="c-tool-card">Python</li>
+              <li class="c-tool-card">NumPy</li>
+              <li class="c-tool-card">pandas</li>
+              <li class="c-tool-card">scikit-learn</li>
+              <li class="c-tool-card">PyTorch</li>
+            </ul>
+          </div>
+
+          <div class="c-tool-group">
+            <p class="c-eyebrow c-tool-group__label">Química &amp; Materiais Computacionais</p>
+            <ul class="c-tool-grid">
+              <li class="c-tool-card">RDKit</li>
+              <li class="c-tool-card">ASE</li>
+              <li class="c-tool-card">pymatgen</li>
+            </ul>
+          </div>
+
+          <div class="c-tool-group">
+            <p class="c-eyebrow c-tool-group__label">Desenvolvimento &amp; Infraestrutura</p>
+            <ul class="c-tool-grid">
+              <li class="c-tool-card">Next.js</li>
+              <li class="c-tool-card">TypeScript</li>
+              <li class="c-tool-card">Git</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="c-section">
+        <h2>Projetos</h2>
+        <p>
+          Atualmente concentro esforços em duas frentes conectadas: mineração de dados em repositórios científicos
+          para previsão de propriedades físicas de materiais, e o desenvolvimento de plataformas interativas de
+          pesquisa voltadas à modernização do ciclo de P&amp;D em materiais para a indústria deep tech. O objetivo
+          comum é o mesmo — reduzir a distância entre gerar um dado e usá-lo para decidir.
+        </p>
+        <div class="c-folder-group">
+          <details class="c-folder" open>
+            <summary class="c-folder__tab">
+              <!--content filter tool-->>
+              <span class="c-folder__tab-left">
+                <span class="c-folder__tab-label">Em Desenvolvimento</span>
+                <span class="c-folder__tab-count">02</span> <!--make counting tool-->
+              </span>
+              <span class="c-folder__tab-icon" aria-hidden="true">+</span>
+            </summary>
+
+            <div class="c-folder__panel">
+              <ul class="c-project-list">
+                <li class="c-project-list__item">
+                  <a class="c-project-list__link" href="https://github.com/gunner-black" target="_blank"
+                    rel="noopener">
+                    <span class="c-project-list__heading">
+                      <span class="c-project-list__title">Mineração de Dados em Materiais</span>
+                      <span class="c-project-list__meta">
+                        <span class="c-project-list__year">Em desenvolvimento</span>
+                        <span class="c-project-list__arrow" aria-hidden="true">↗</span>
+                      </span>
+                    </span>
+                    <span class="c-project-list__desc">
+                      Mineração de dados em repositórios científicos para previsão de propriedades físicas de
+                      materiais.
+                    </span>
+                  </a>
+                </li>
+                <li class="c-project-list__item">
+                  <a class="c-project-list__link" href="https://github.com/gunner-black" target="_blank"
+                    rel="noopener">
+                    <span class="c-project-list__heading">
+                      <span class="c-project-list__title">Plataforma de Pesquisa P&amp;D</span>
+                      <span class="c-project-list__meta">
+                        <span class="c-project-list__year">Em desenvolvimento</span>
+                        <span class="c-project-list__arrow" aria-hidden="true">↗</span>
+                      </span>
+                    </span>
+                    <span class="c-project-list__desc">
+                      Plataforma interativa de pesquisa voltada à modernização do ciclo de P&amp;D em materiais.
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="c-folder">
+            <summary class="c-folder__tab">
+              <span class="c-folder__tab-left">
+                <span class="c-folder__tab-label">Publicado</span>
+                <span class="c-folder__tab-count">01</span> <!--make counting tool-->>
+              </span>
+              <span class="c-folder__tab-icon" aria-hidden="true">+</span>
+            </summary>
+
+            <div class="c-folder__panel">
+              <ul class="c-project-list">
+                <li class="c-project-list__item">
+                  <a class="c-project-list__link" href="https://github.com/gunner-black/gunner-black.github.io"
+                    target="_blank" rel="noopener">
+                    <span class="c-project-list__heading">
+                      <span class="c-project-list__title">gunner-black.github.io</span>
+                      <span class="c-project-list__meta">
+                        <span class="c-project-list__year">2026</span>
+                        <span class="c-project-list__arrow" aria-hidden="true">↗</span>
+                      </span>
+                    </span>
+                    <span class="c-project-list__desc">
+                      Este site: página pessoal e acadêmica em HTML, CSS e JavaScript puro, sem framework e sem build
+                      step.
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+  </div>
+</main>
+
+<footer class="c-footer">
+    <div class="o-container">
+      <div class="c-footer__identity">
+        <p class="c-footer__name">Kauã Sales</p>
+        <p class="c-footer__role">
+          Estudante de Engenharia de Materiais — Universidade Federal do Cariri (UFCA)
+        </p>
+        <span class="c-tag">Materials Informatics</span>
       </div>
-    </section>
-    <section id="contact">
-    </section>
-  </main>
-  <div class="c-divider"></div>
-  <footer class="u-mt-4 u-align-start o-container">
-    <nav aria-label="Navegação secundária">
-      <p>2026 <a href="">Kaua Sales</a></p>
-      <p>Desenvolvido por <a href="">MONO <abbr title="Coletivo de Tecnologia e Design">ctd</abbr></a></p>
-      <ul>
-        <li>
-          <a rel="noopener" target="_blank" title="" href="http://">
-            <i class="fa-brands fa-medium"></i>
-          </a>
-        </li>
-        <li>
-          <a rel="noopener" target="_blank" title="" href="http://">
-            <i class="fa-brands fa-linkedin-in"></i>
-          </a>
-        </li>
-        <li>
-          <a rel="noopener" target="_blank" title="" href="http://">
-            <i class="fa-brands fa-instagram"></i>
-          </a>
-        </li>
-        <li>
-          <a rel="noopener" target="_blank" title="" href="mailto:kauasalesfeitosa@gmail.com">
-            <i class="fa-solid fa-envelope"></i>
-          </a>
-        </li>
-        <li>
-          <a rel="noopener" target="_blank" title="" href="http://">
-            <i class="fa-brands fa-github"></i>
-          </a>
-        </li>
-        <li>
-          <a rel="noopener" target="_blank" title="" href="http://">
-            <i class="fa-brands fa-mastodon"></i>
-          </a>
-        </li>
-      </ul>
-    </nav>
+      <div class="c-footer__bottom">
+        <p class="c-footer__copy">
+          © <span id="footer-year">2026</span> Kauã Sales. Contato utilizado exclusivamente para fins acadêmicos e
+          profissionais.
+        </p>
+        <nav class="c-footer__legal" aria-label="Navegação secundária">
+          <a href="./src/page/privacy.html">Política de Privacidade</a>
+          <a href="./src/page/cookies.html">Cookies</a>
+          <a href="./src/page/terms-of-use.html">Termos de Uso</a>
+          <a class="c-footer__top-link" href="#top">Voltar ao topo ↑</a>
+        </nav>
+      </div>
+    </div>
   </footer>
+
+  <div id="cookie-banner" class="c-cookie-banner is-hidden" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
+    <p>
+      Este site usa apenas cookies essenciais ao funcionamento. 
+      Saiba mais na <a class="c-link-subtle" href="./src/page/cookies.html">Política de Cookies</a>.
+    </p>
+    <div class="c-cookie-banner__actions">
+      <button id="cookie-decline" class="c-btn c-btn--ghost" type="button">Recusar</button>
+      <button id="cookie-accept" class="c-btn" type="button">Aceitar</button>
+    </div>
+  </div>
 
   <script defer src="https://unpkg.com/@barba/core"></script>
   <script defer src="https://unpkg.com/@barba/css"></script>

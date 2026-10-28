@@ -1,0 +1,4 @@
+presentation                = carta-de-apresentacao
+trajectory                  = trajetoria
+computational-materials     = materiais-computacionais
+projects                    = projetos
