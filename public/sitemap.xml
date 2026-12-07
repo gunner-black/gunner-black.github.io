@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://(url)</loc>
-    <lastmod>2026.09.03</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://gunner-black.github.io/</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://(url)/developer</loc>
-    <lastmod>2026.09.03</lastmod>
-    <changefreq>montly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://gunner-black.github.io/privacidade.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://gunner-black.github.io/cookies.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://gunner-black.github.io/termos.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
   </url>
 </urlset>

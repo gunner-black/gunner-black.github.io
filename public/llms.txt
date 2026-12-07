@@ -1,9 +1,20 @@
-# Nome do Site / Pessoa
+# Kauã Sales
 
-> Resumo em 1-2 linhas do que o site é.
+> Site pessoal de Kauã Sales, estudante de Engenharia de Materiais na Universidade Federal do Cariri (UFCA). Reúne a apresentação, a trajetória científica, as ferramentas de computação científica e os projetos em Materials Informatics, P&D e desenvolvimento sustentável.
 
-## Seções
-- [Home](https://gunner-black.github.io/) — apresentação e posicionamento
+O site é uma página única em português (pt-BR), estática, com blocos de conteúdo e páginas legais.
 
-## Contato
-- LinkedIn: linkedin.com/in/
+## Página principal
+
+- [Kauã Sales](https://gunner-black.github.io/): apresentação, carta de apresentação, trajetória e fundação científica, tecnologias e ferramentas, projetos e plataformas, contato e colaboração científica.
+
+## Páginas legais
+
+- [Política de Privacidade](https://gunner-black.github.io/privacidade.html): tratamento de dados pessoais conforme a LGPD.
+- [Cookies](https://gunner-black.github.io/cookies.html): cookies de métricas do Google Analytics e como controlá-los.
+- [Termos de Uso](https://gunner-black.github.io/termos.html): regras de uso do site.
+
+## Observações
+
+- O contato é usado exclusivamente para fins acadêmicos e profissionais.
+- O conteúdo descreve a trajetória pessoal do autor e não substitui publicações científicas revisadas por pares.

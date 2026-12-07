@@ -1,95 +1,59 @@
-# gunner-black.github.io
-Desenvolvimento de página pessoal, para portfólio, e currículo acadêmico e profissional. Com HTML semântico, CSS vanila com arquitetura de camadas, transições SPA via barba.js. Sem framework, e sem build step.
+# Kauã Sales — site pessoal
 
-[![MIT](https://img.shields.io/badge/license-MIT-4ec9b0.svg)](LICENSE)
-[![barba.js](https://img.shields.io/badge/barba.js-2.x-ff6b35.svg)](https://github.com/barbajs/barba.js)
+Site estático e responsivo de Kauã Sales, estudante de Engenharia de Materiais na UFCA. Apresenta a trajetória científica, as ferramentas de computação científica e os projetos em Materials Informatics, P&D e desenvolvimento sustentável.
 
-## Overview
-Site pessoal focado em performance e SEO técnico. Transições de páginas sem recarregar o DOM — por meio da biblioteca de JavaScript "barba.js", que preserva seu estado e animação entre visualizações.
+**Site:** https://gunner-black.github.io/
 
-- Estrutura em HTML semântico: Dado por acessibilidade e SEO.
-- Estilo em CSS vanila, com multi camadas: Entregando zero dependência externa e controle total de estilização e comportamento.
-- Interação entre JS vanila e a biblioteca "barba.js": Com SPA feel sem bundler.
-- SEO, com Schema.org e llms.txt: Oferecendo visibilidade em busca além dos mecanismo de pesquisa tradicionais, em conformidade com as novas tecnologias de agente de IA.
+## Stack
+
+- HTML5, CSS3 e JavaScript puros (vanilla), sem framework e sem etapa de build.
+- Fontes: Inter e Lora (Google Fonts).
+- Hospedagem: GitHub Pages, publicado por GitHub Actions.
+- Métricas: Google Analytics 4 com Consent Mode v2 e aviso de cookies.
 
 ## Estrutura
-```markdown
-/
-├── index.html
-├── AGENTS.md
-├── LICENSE
-├── README.md
-├── .gitignore
-│
-├── docs/
-│   ├── adr/
-│   ├── assets/
-│   ├── idea/
-│   ├── changelog.md
-│   ├── content-guide.md
-│   ├── roadmap.md
-│   └── style.guide.md
-│
-├── public/
-│   ├── images/
-│   ├── llms.txt
-│   ├── robots.txt
-│   └── sitemap.xml
-│
-└── src/
-    ├── assets/
-    |   ├── css/
-    |   |   ├── main.css
-    |   |   ├── variables.css
-    |   |   ├── responsive.css
-    |   |   ├── utilities.css
-    |   |   ├── components.css
-    |   |   ├── img.css
-    |   |   ├── txt.css
-    |   |   └── animation.css
-    |   └── js/
-    |       ├── libs/
-    |       ├── main.js
-    |       ├── barba.js
-    |       └── animation.js
-    ├── components/
-    └── page/
-            ├── unlist/
-            ├── terms-of-use.html
-            ├── privacy.html
-            └── cookies.html
+
+```
+.
+├── .github/workflows/deploy.yml   Publicação no GitHub Pages
+├── docs/                          Guia de estilo, roadmap e changelog
+├── public/                        robots.txt, sitemap.xml e llms.txt (vão para a raiz do site)
+└── src/                           Código do site (vai para a raiz do site)
+    ├── index.html                 Página principal (pt-BR)
+    ├── privacidade.html
+    ├── cookies.html
+    ├── termos.html
+    ├── css/styles.css             Tokens de design e estilos
+    ├── js/                        main, spectrum, analytics, consent
+    └── assets/icons/              Ícones da seção Tecnologias
 ```
 
-### CSS convensões
-- main.css: centralização de estilização.
-- variables.css: folha de variáveis de estilo.
-- responsive.css: dinamica de comportamente em relação a porta de visualização.
-- utilities.css: classes atômicas de uma propiedade.
-- components.css: estilização de blocos.
-- img.css: comportamendo de arquivos visuais.
-- txt.css: tipografia central.
-- animation.css: desenvolvimento de comportamento dinamico.
+No deploy, o conteúdo de `src/` e de `public/` é copiado para a raiz do site. Por isso `robots.txt` fica acessível em `/robots.txt`, e não em `/public/robots.txt`.
 
-### SEO
-- "HTML" semântico, com uso de tags de estrutura. 
-- "JSON-LD" com base objetivo e formulação da página, usando-se de artefato os tipos "Person" e "Head".
-- Entrega de índice, com "llms.txt", para agentes de IA, com lincamento, tags de importância e blockquote.
-- "Meta description" única por página, e uso de "org:(...)" e "twitter:(...)".
+## Rodar localmente
 
-## Documentação
-- "AGENTS.md" emite decisões e contexto para agentes de IA operarem sobre o projeto. 
-- O "adr/" indica decisões de arquitetura.
-- "changelog.md" para histórico de mudanças.
-- Tipo "(name)-guide", abordam tutoriais para criação, e estilização de componentes ou funções.
-- "roadmap.md", define as rotas e decisões tomadas de acordo com etapa do projeto. 
+Não há dependências. Sirva a pasta com qualquer servidor estático, por exemplo:
 
+```bash
+cd src
+python3 -m http.server 8000
+```
 
-This project is licensed under the [MIT License](LICENSE).
+Abra http://localhost:8000. Para testar também `robots.txt` e `sitemap.xml`, copie `public/` para dentro de `src/` temporariamente (não versione essa cópia).
 
-#### [Kauã Sales]
-> Materials engineer in training at the Federal University of Cariri (UFCA).
+## Publicar
 
-- [Presentation](https://github.com/gunner-black/gunner-black)
-- [Site](https://github.com/gunner-black/gunner-black.github.io)
-- [GitHub](https://github.com/gunner-black)
-- [Lattes](http://lattes.cnpq.br/9947652074551169)
+1. Em **Settings → Pages**, escolha **Source: GitHub Actions**.
+2. Faça push na branch `main`. O workflow `Deploy` monta o site e publica.
+
+## Estilo
+
+Todas as cores, fontes, tamanhos e espaçamentos ficam como variáveis CSS no `:root` de `src/css/styles.css`. Veja [`docs/style-guide.md`](docs/style-guide.md).
+
+## Privacidade e métricas
+
+O Google Analytics só grava cookies depois que o visitante aceita o aviso de cookies. A escolha fica salva no navegador por 12 meses e pode ser alterada na página de Cookies.
+
+## Licença
+
+O código-fonte usa a licença MIT (veja [`LICENSE`](LICENSE)). Os textos e a identidade do site são de Kauã Sales, e os nomes e logotipos de tecnologias exibidos pertencem aos seus respectivos titulares.

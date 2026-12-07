@@ -1,9 +1,18 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Build local e dependências
+_site/
+node_modules/
+
+# Segredos e logs
 .env
 .env.*
-
-.idea/
-.vscode/
-node_modules/
-unlist/
-
 *.log
