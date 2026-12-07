@@ -25,9 +25,13 @@ jobs:
 
       - name: Montar o site (src/ + public/ na raiz)
         run: |
-          mkdir _site
-          cp -r src/. _site/
-          cp -r public/. _site/
+          rm -rf _site
+          mkdir -p _site
+          if [ -d "src" ]; then cp -r src/. _site/; fi
+          if [ -d "public" ]; then cp -r public/. _site/; fi
+          rm -f _site/README.md
+          echo "Arquivos na raiz de _site:"
+          ls -la _site
 
       - uses: actions/configure-pages@v5
 
